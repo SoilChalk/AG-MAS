@@ -1,0 +1,3 @@
+[submodule "benchmarks/REALM-Bench"]
+	path = benchmarks/REALM-Bench
+	url = https://github.com/genglongling/REALM-Bench
